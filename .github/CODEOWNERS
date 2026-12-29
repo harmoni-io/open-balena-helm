@@ -1,0 +1,4 @@
+# The files that build, test and deploy this repo. A pull request that changes them needs one of these owners.
+/.github/ @harmoni-io/infra
+Jenkinsfile* @harmoni-io/infra
+*Dockerfile* @harmoni-io/infra
